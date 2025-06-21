@@ -1,0 +1,62 @@
+.panel {
+  background-color: #f8ffcf;
+  color: black;
+  padding: 5%;
+  border-radius: 8px;
+  width: 100%; /* usa un porcentaje del ancho del contenedor */
+ height: 30%;
+
+}
+
+/* Sección de tendencias */
+.tendencias-container {
+  padding: 2rem;
+  background-color: #fafcf2; /* puedes cambiar el fondo */
+  text-align: left;
+}
+
+.tendencias-container h2 {
+  font-size: 24px;
+ margin-top: 5px; /* o menos si lo quieres más pegado */
+}
+
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center; /* centra los círculos horizontalmente */
+  padding-left: 0; /* elimina padding si tienes */
+}
+
+
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px; /* más espacio horizontal y vertical */
+  text-align: center;
+ 
+}
+
+
+.categoria:hover {
+  transform: scale(1.05);
+}
+
+.categoria img {
+  width: 140px;     /* antes 100px */
+  height: 140px;    /* antes 100px */
+  object-fit: cover;
+  border-radius: 60%;
+ 
+}
+
+
+.categoria span {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.categoria.activa span {
+  text-decoration: underline;
+}
