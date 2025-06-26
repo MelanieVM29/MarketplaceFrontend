@@ -1,0 +1,63 @@
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.auth-box {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.auth-box h2 {
+  margin-bottom: 1rem;
+  color: #000000;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.auth-box input {
+  padding: 0.7rem;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  background-color: rgb(255, 255, 255);
+  color: #000000;
+}
+
+.auth-box button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.divider {
+  margin-top: 1rem;
+  color: #aaa;
+}
+
+.toggle {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.toggle span {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: 500;
+}
